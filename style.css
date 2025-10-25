@@ -1,0 +1,58 @@
+body {
+    background: #dff3fc;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+form, .results-box {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid #0099cc;
+    border-radius: 6px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 95%;
+    background: #043043;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #005f88;
+}
+
+a.back {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #0077aa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a.back:hover {
+    text-decoration: underline;
+}

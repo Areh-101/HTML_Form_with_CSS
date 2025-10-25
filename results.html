@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Results</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Submitted Information</h1>
+
+    <div class="results-box">
+        <p><strong>First Name:</strong> <span id="firstname"></span></p>
+        <p><strong>Last Name:</strong> <span id="lastname"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Age:</strong> <span id="age"></span></p>
+        <p><strong>Favorite Color:</strong> <span id="favcolor"></span></p>
+        <p><strong>Birthdate:</strong> <span id="birthdate"></span></p>
+        <p><strong>Program:</strong> <span id="program"></span></p>
+        <p><strong>Gender:</strong> <span id="gender"></span></p>
+        <p><strong>Hobbies:</strong> <span id="hobby"></span></p>
+        <p><strong>Comments:</strong> <span id="comments"></span></p>
+    </div>
+
+    <a class="back" href="index.html">← Back to Form</a>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        params.forEach((value, key) => {
+            document.getElementById(key).textContent = value;
+        });
+    </script>
+
+</body>
+</html>
